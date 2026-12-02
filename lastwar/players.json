@@ -599,8 +599,7 @@
       "rank": "R3",
       "power": 60,
       "yc_sm": 0,
-      "yc_hn": 2,
-      "note": "HN ban (yc_hn=2 after HN 2026-11-26/27) - expires Sat 2026-12-05"
+      "yc_hn": 0
     },
     "em bé cừu": {
       "rank": "R3",
@@ -1311,8 +1310,20 @@
           },
           {
             "r": "R3",
+            "name": "em bé cừu",
+            "power": 61.5,
+            "reason": ""
+          },
+          {
+            "r": "R3",
             "name": "Cậu Giời",
             "power": 60.1,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "em bé sói",
+            "power": 59.8,
             "reason": ""
           },
           {
@@ -1344,7 +1355,9 @@
             "name": "Cúc Hoa Long Lanh",
             "power": 58.5,
             "reason": ""
-          },
+          }
+        ],
+        "subs": [
           {
             "r": "R3",
             "name": "Snackkiee",
@@ -1356,14 +1369,6 @@
             "name": "Nhím tóc xù",
             "power": 57.3,
             "reason": ""
-          }
-        ],
-        "subs": [
-          {
-            "r": "R3",
-            "name": "em bé cừu",
-            "power": 61.5,
-            "reason": "yc=1"
           },
           {
             "r": "R1",
@@ -1412,12 +1417,6 @@
             "name": "Nguyenngoctuan",
             "power": 51.7,
             "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "KYLEPHAM2401",
-            "power": 49,
-            "reason": ""
           }
         ],
         "dayoff": [],
@@ -1427,7 +1426,14 @@
         "date": "2026-12-03",
         "time": "21:30 ICT",
         "period": "night 21:30",
-        "waiting": []
+        "waiting": [
+          {
+            "r": "R3",
+            "name": "KYLEPHAM2401",
+            "power": 49,
+            "reason": ""
+          }
+        ]
       },
       "B": {
         "main": [
