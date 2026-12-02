@@ -19,6 +19,8 @@ Moved off GitHub Pages — the page now lives in its own Vercel deployment
 | 🏜️ Bão Sa Mạc (SM) | Fri 18:30 ICT | Sat 08:30 ICT | 20 | 10 | Mon 9am | Thu 9am |
 | ⛰️ Bão Hẻm Núi (HN) | Thu 21:30 ICT | Fri 08:30 ICT | 20 | 10 | Sat 9am | Tue 9am |
 
+**Lineup is locked after registration closes.** Once a battle's registration has closed (HN Tue 9am, SM Thu 9am), don't change that battle's lineup. This covers new registrations, renames, bans and rank changes: update the player records, but leave the lineup until the result is processed and the lineup resets. Only change a locked lineup if the user explicitly asks.
+
 ## Official Data Model
 - **`next_lineup`** = editable upcoming lineup
 - Each `next_lineup.[sm|hn].[A|B]` contains only:
