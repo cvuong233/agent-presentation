@@ -48,6 +48,7 @@ Moved off GitHub Pages — the page now lives in its own Vercel deployment
 - **Always show the latest in-game name.** When a rename is confirmed, merge the old entry into the new name everywhere in `players.json` (roster, ranks, lineups, last match scores) and keep the old entry's yellow cards, bans and notes. Spell names exactly as they appear in the latest screenshot.
 - **Other alliance tags = not our member.** A player posting with a tag other than `[M8z]` (e.g. `[SXM]`) is not registered, and if they were on our roster they've left: remove them.
 - **Indefinite bans.** A player with `players[name].banned: true` cannot register for SM or HN until the user lifts it (then delete `banned` and the note). Ignore their registrations.
+- **Timed manual bans.** `players[name].ban_sm_until` / `ban_hn_until` (a Saturday date) bans a player from that battle type until that Saturday, set by the user directly (not a yellow card). Ignore their registrations for that type and don't re-insert them in the reset while the ban is active. Playing a battle does not clear it, and their `yc` count is untouched. When the date has passed, delete the field and the note.
 - **Only current clan members count:** registrations from players not in `players` (left the clan, or other alliance tags like `[SXM]`, `[AppA]`) are ignored.
 - **No cm rule, no score-based selection** — these are abolished. The **YC rule is live** — see below.
 - **Dayoff:** player misses the upcoming match but is expected back the following cycle

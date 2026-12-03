@@ -722,7 +722,9 @@
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 58
+      "power": 58,
+      "ban_hn_until": "2026-12-12",
+      "note": "HN ban for week of 2026-12-10/11 (by Cuong 2026-12-03) - expires Sat 2026-12-12"
     },
     "TcSnack": {
       "rank": "R3",
