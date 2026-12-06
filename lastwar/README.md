@@ -158,13 +158,13 @@ Two misses back to back, nothing in between. Banned: removed from HN main, subs,
 
 ## Fixed Players
 - **All R4/R5 are fixed players.** When someone is promoted to R4, set `players[name].fixed` to their usual team in the same edit.
-- **Fixed Team A (auto-registered every week):** Lerxinhiu, LinLin, zdevils, cường khùng, Rymi68, PTKhang RiO, Trĩ Đế, ʚɞ FOBIYA ʚɞ, ZzBMT47zz
+- **Fixed Team A (auto-registered every week):** Lerxinhiu, LinLin, zdevils, cường khùng, Rymi68, PTKhang RiO, Như Hoa cô nương, ʚɞ FOBIYA ʚɞ, ZzBMT47zz
 - **Fixed Team B (auto-registered every week):** Hải Anh 0612
 - At the start of each registration period, fixed players are automatically inserted into their team using their last stored power (`players[name].power` in `players.json`). They don't need to manually register.
 
 ## Ranks
 - **R5:** Lerxinhiu
-- **R4:** PTKhang RiO, Rymi68, cường khùng, LinLin, ʚɞ FOBIYA ʚɞ, Hải Anh 0612, Trĩ Đế, zdevils, ZzBMT47zz
+- **R4:** PTKhang RiO, Rymi68, cường khùng, LinLin, ʚɞ FOBIYA ʚɞ, Hải Anh 0612, Như Hoa cô nương, zdevils, ZzBMT47zz
 - **R3:** everyone else (see players.json)
 - **R2:** KhoaiiTây, Chua24, ChanzChanz, Bảo Anh 2011, HÀ NỘI, TrumNt
 - **R1:** 洋芋片片 NCT2, Hồng hài dón, 一程 ໃᘏᗢ Miu

@@ -20,7 +20,7 @@
       "LinLin",
       "ʚɞ FOBIYA ʚɞ",
       "Hải Anh 0612",
-      "Trĩ Đế",
+      "Như Hoa cô nương",
       "zdevils",
       "ZzBMT47zz"
     ],
@@ -106,7 +106,6 @@
       "Ngọc Hân 24",
       "Hương Siro",
       "War Soldier 01",
-      "Như Hoa cô nương",
       "Snackkiee",
       "em bé cừu",
       "em bé sói",
@@ -606,13 +605,12 @@
       "yc_sm": 0,
       "yc_hn": 0
     },
-    "Trĩ Đế": {
+    "Như Hoa cô nương": {
       "rank": "R4",
       "power": 59,
-      "yc_sm": 2,
-      "yc_hn": 2,
-      "fixed": "A",
-      "note": "HN & SM ban (yc_hn=2, yc_sm=2 after HN 2026-12-03/04 and SM 2026-12-04/05) - expires Sat 2026-12-12"
+      "yc_sm": 0,
+      "yc_hn": 0,
+      "fixed": "A"
     },
     "ʚɞ FOBIYA ʚɞ": {
       "rank": "R4",
@@ -843,11 +841,6 @@
       "yc_hn": 0,
       "power": 60
     },
-    "Như Hoa cô nương": {
-      "rank": "R3",
-      "yc_sm": 0,
-      "yc_hn": 0
-    },
     "Snackkiee": {
       "rank": "R3",
       "yc_sm": 0,
@@ -905,6 +898,12 @@
             "r": "R4",
             "name": "ʚɞ FOBIYA ʚɞ",
             "power": 63.0,
+            "reason": "R4"
+          },
+          {
+            "r": "R4",
+            "name": "Như Hoa cô nương",
+            "power": 59,
             "reason": "R4"
           }
         ],
@@ -993,6 +992,12 @@
             "r": "R4",
             "name": "ʚɞ FOBIYA ʚɞ",
             "power": 63.0,
+            "reason": "R4"
+          },
+          {
+            "r": "R4",
+            "name": "Như Hoa cô nương",
+            "power": 59,
             "reason": "R4"
           }
         ],
