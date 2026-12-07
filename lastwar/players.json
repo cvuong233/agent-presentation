@@ -2,10 +2,10 @@
   "meta": {
     "clan": "Mates",
     "game": "Last War VN",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "notes": "C V = cường khùng (R4). SM = Bão Sa Mạc (Desert Storm). HN = Bão Hẻm Núi (Canyon Storm). Official model: last_matches = history, next_lineup = editable upcoming lineup. Both battles use 20 main / 10 subs. Lineup sorted by squad power descending. Fixed players (fixed=A/B) are auto-registered into their team each week using their stored power.",
-    "updated_hn_a": "2026-12-06",
-    "updated_hn_b": "2026-12-06",
+    "updated_hn_a": "2026-12-07",
+    "updated_hn_b": "2026-12-07",
     "updated_sm_b": "2026-12-06",
     "updated_sm_a": "2026-12-06"
   },
@@ -79,7 +79,6 @@
       "63 TiềnGiang",
       "tâm1980",
       "Thiện phương",
-      "凱棓 Nct2",
       "Khánhh Báooo",
       "Lê mina",
       "老爺中古車",
@@ -109,7 +108,9 @@
       "Snackkiee",
       "em bé cừu",
       "em bé sói",
-      "Sting Chanh"
+      "Sting Chanh",
+      "Augustist",
+      "Chỉ Huy 395721421"
     ],
     "R2": [
       "KhoaiiTây",
@@ -278,7 +279,7 @@
       "fixed": "A",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 62
+      "power": 63
     },
     "Rymi68": {
       "rank": "R4",
@@ -305,7 +306,7 @@
     },
     "Nguyenngoctuan": {
       "rank": "R3",
-      "power": 52,
+      "power": 53,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -320,7 +321,7 @@
     },
     "Đập Chai": {
       "rank": "R3",
-      "power": 54,
+      "power": 56,
       "yc_hn": 0,
       "yc_sm": 0
     },
@@ -329,38 +330,38 @@
     },
     "Marines Malevolent": {
       "rank": "R3",
-      "power": 53.9,
+      "power": 55.6,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "RùaNgáo": {
       "rank": "R3",
-      "power": 57.1,
+      "power": 57.7,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "Thanhh Tân": {
       "rank": "R3",
-      "power": 54.5,
+      "power": 55,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "Chivas2026": {
       "rank": "R3",
-      "power": 54,
+      "power": 54.6,
       "yc_sm": 0,
       "yc_hn": 0,
       "note": ""
     },
     "NgocNamBoss": {
       "rank": "R3",
-      "power": 53,
+      "power": 53.5,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "Aaaluan": {
       "rank": "R3",
-      "power": 49,
+      "power": 51.3,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -372,7 +373,7 @@
     },
     "tâm1980": {
       "rank": "R3",
-      "power": 55.6,
+      "power": 57,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -387,7 +388,7 @@
     },
     "SanTa 1386": {
       "rank": "R3",
-      "power": 53.8,
+      "power": 54,
       "yc_hn": 0,
       "yc_sm": 0
     },
@@ -432,13 +433,13 @@
     },
     "Trai Cầu Tõm": {
       "rank": "R3",
-      "power": 54.2,
+      "power": 54.6,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "sửa máy promax": {
       "rank": "R3",
-      "power": 60,
+      "power": 60.5,
       "yc_hn": 0,
       "yc_sm": 0
     },
@@ -462,7 +463,7 @@
     "63 TiềnGiang": {
       "rank": "R3",
       "note": "",
-      "power": 58,
+      "power": 59,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -476,7 +477,7 @@
     "Bắp đại ca": {
       "rank": "R3",
       "note": "",
-      "power": 58.5,
+      "power": 59.5,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -484,7 +485,7 @@
       "rank": "R3",
       "dayoff": false,
       "note": "",
-      "power": 58.8,
+      "power": 59.3,
       "yc_hn": 0,
       "yc_sm": 0
     },
@@ -492,25 +493,25 @@
       "rank": "R3",
       "dayoff": false,
       "note": "",
-      "power": 62.5,
+      "power": 63,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "ÒÓO": {
       "rank": "R3",
-      "power": 57,
+      "power": 58,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "Cúc Hoa Long Lanh": {
       "rank": "R3",
-      "power": 58.6,
+      "power": 59,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "Kendy Nguyên 86": {
       "rank": "R3",
-      "power": 57.5,
+      "power": 58.8,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -522,50 +523,50 @@
     },
     "Deptraitube2012": {
       "rank": "R3",
-      "power": 64.5,
+      "power": 65,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "ZzBMT47zz": {
       "rank": "R4",
-      "power": 64,
+      "power": 65,
       "yc_sm": 0,
       "yc_hn": 0,
       "fixed": "A"
     },
     "Bơ Bắp 1": {
       "rank": "R3",
-      "power": 60,
+      "power": 61,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "Bạch Long Mã": {
       "rank": "R3",
-      "power": 62,
+      "power": 63,
       "yc_hn": 0,
       "yc_sm": 0
     },
     "eMorgenröte": {
       "rank": "R3",
-      "power": 59,
+      "power": 59.7,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "Clone or Souly౨ৎ": {
       "rank": "R3",
-      "power": 58.5,
+      "power": 58.8,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "PoMzzz": {
       "rank": "R3",
-      "power": 59,
+      "power": 59.3,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "Long Tướng Trĩ": {
       "rank": "R3",
-      "power": 54,
+      "power": 55,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -577,7 +578,7 @@
     },
     "em bé vịt": {
       "rank": "R3",
-      "power": 61.8,
+      "power": 62.1,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -589,13 +590,13 @@
     },
     "Mèoo siêu nhân": {
       "rank": "R3",
-      "power": 55,
+      "power": 55.6,
       "yc_sm": 0,
       "yc_hn": 0
     },
     "em bé sói": {
       "rank": "R3",
-      "power": 60,
+      "power": 60.5,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -622,13 +623,13 @@
     "Sầu Miu Miu": {
       "rank": "R3",
       "note": "",
-      "power": 57,
+      "power": 57.2,
       "yc_sm": 1,
       "yc_hn": 0
     },
     "KhoaiiTây": {
       "rank": "R2",
-      "power": 56.1,
+      "power": 56.3,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -647,13 +648,13 @@
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 55.87
+      "power": 56.35
     },
     "Amber粉粉泡芙": {
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 55.76
+      "power": 56.13
     },
     "War Soldier 01": {
       "rank": "R3",
@@ -686,7 +687,7 @@
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 56.5
+      "power": 56
     },
     "K A Z U U M A": {
       "rank": "R3",
@@ -733,7 +734,7 @@
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 55.5
+      "power": 55.8
     },
     "YOISHUGO": {
       "rank": "R3",
@@ -753,12 +754,6 @@
       "power": 56,
       "banned": true,
       "note": "Banned from registering (SM & HN) by Cuong 2026-11-27 - until further notice"
-    },
-    "凱棓 Nct2": {
-      "rank": "R3",
-      "yc_sm": 0,
-      "yc_hn": 0,
-      "power": 59.4
     },
     "Lê mina": {
       "rank": "R3",
@@ -780,13 +775,13 @@
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 60.3
+      "power": 60.4
     },
     "Idrisali": {
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 55
+      "power": 56.9
     },
     "Mãnh Hổ 0007": {
       "rank": "R3",
@@ -801,7 +796,7 @@
     },
     "Kimm Khánhhh": {
       "rank": "R3",
-      "power": 53,
+      "power": 53.5,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -852,6 +847,18 @@
       "yc_sm": 0,
       "yc_hn": 0,
       "power": 60.5
+    },
+    "Augustist": {
+      "rank": "R3",
+      "yc_sm": 0,
+      "yc_hn": 0,
+      "power": 59.3
+    },
+    "Chỉ Huy 395721421": {
+      "rank": "R3",
+      "yc_sm": 0,
+      "yc_hn": 0,
+      "power": 60
     }
   },
   "next_lineup": {
@@ -961,7 +968,7 @@
           {
             "r": "R4",
             "name": "LinLin",
-            "power": 62,
+            "power": 63,
             "reason": "R4"
           },
           {
@@ -985,7 +992,7 @@
           {
             "r": "R4",
             "name": "ZzBMT47zz",
-            "power": 64,
+            "power": 65,
             "reason": "R4"
           },
           {
@@ -999,9 +1006,125 @@
             "name": "Như Hoa cô nương",
             "power": 59,
             "reason": "R4"
+          },
+          {
+            "r": "R3",
+            "name": "Deptraitube2012",
+            "power": 65,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Thiện phương",
+            "power": 63,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "em bé vịt",
+            "power": 62.1,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "em bé cừu",
+            "power": 62,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "em bé sói",
+            "power": 60.5,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "sửa máy promax",
+            "power": 60.5,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Cậu Giời",
+            "power": 60.4,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Chỉ Huy 395721421",
+            "power": 60,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Bắp đại ca",
+            "power": 59.5,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "ᵛᶰ Đậu Hũ",
+            "power": 59.3,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "PoMzzz",
+            "power": 59.3,
+            "reason": ""
           }
         ],
-        "subs": [],
+        "subs": [
+          {
+            "r": "R3",
+            "name": "Cúc Hoa Long Lanh",
+            "power": 59,
+            "reason": ""
+          },
+          {
+            "r": "R1",
+            "name": "Hồng hài dón",
+            "power": 58,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "tâm1980",
+            "power": 57,
+            "reason": "dự bị",
+            "vol_sub": true
+          },
+          {
+            "r": "R3",
+            "name": "Đập Chai",
+            "power": 56,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "M A T E",
+            "power": 56,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Mèoo siêu nhân",
+            "power": 55.6,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Long Tướng Trĩ",
+            "power": 55,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Nguyenngoctuan",
+            "power": 53,
+            "reason": ""
+          }
+        ],
         "dayoff": [],
         "slot": "A",
         "maxMain": 20,
@@ -1018,9 +1141,173 @@
             "name": "Hải Anh 0612",
             "power": 58,
             "reason": "R4"
+          },
+          {
+            "r": "R3",
+            "name": "Bạch Long Mã",
+            "power": 63,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Bơ Bắp 1",
+            "power": 61,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "eMorgenröte",
+            "power": 59.7,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Augustist",
+            "power": 59.3,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "63 TiềnGiang",
+            "power": 59,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Kendy Nguyên 86",
+            "power": 58.8,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Clone or Souly౨ৎ",
+            "power": 58.8,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "ÒÓO",
+            "power": 58,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "RùaNgáo",
+            "power": 57.7,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Sầu Miu Miu",
+            "power": 57.2,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Idrisali",
+            "power": 56.9,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "休閒兔OoO Thỏ",
+            "power": 56.35,
+            "reason": ""
+          },
+          {
+            "r": "R2",
+            "name": "KhoaiiTây",
+            "power": 56.3,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Amber粉粉泡芙",
+            "power": 56.13,
+            "reason": "",
+            "flex": true
+          },
+          {
+            "r": "R3",
+            "name": "Phạm khánhh",
+            "power": 56,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "trĩ yêu mình em",
+            "power": 56,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Andy Le",
+            "power": 55.8,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Marines Malevolent",
+            "power": 55.6,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Thanhh Tân",
+            "power": 55,
+            "reason": ""
           }
         ],
-        "subs": [],
+        "subs": [
+          {
+            "r": "R3",
+            "name": "Trai Cầu Tõm",
+            "power": 54.6,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Chivas2026",
+            "power": 54.6,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "danhoanh",
+            "power": 54,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "SanTa 1386",
+            "power": 54,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "NgocNamBoss",
+            "power": 53.5,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Kimm Khánhhh",
+            "power": 53.5,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "hanubeast",
+            "power": 53,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Aaaluan",
+            "power": 51.3,
+            "reason": ""
+          }
+        ],
         "dayoff": [],
         "slot": "B",
         "maxMain": 20,
@@ -1032,5 +1319,11 @@
       }
     }
   },
-  "recent_removed": []
+  "recent_removed": [
+    {
+      "name": "凱棓 Nct2",
+      "reason": "switched to [JuOg] tag (left clan)",
+      "date": "2026-12-07"
+    }
+  ]
 }
