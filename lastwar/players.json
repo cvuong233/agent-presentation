@@ -56,7 +56,7 @@
       "ÒÓO",
       "Long Tướng Trĩ",
       "Chivas2026",
-      "MrAugust2886",
+      "Augustist",
       "Mèoo siêu nhân",
       "Andy Le",
       "cu tí nhỏ xíu",
@@ -109,7 +109,6 @@
       "em bé cừu",
       "em bé sói",
       "Sting Chanh",
-      "Augustist",
       "Chỉ Huy 395721421"
     ],
     "R2": [
@@ -145,7 +144,7 @@
           "ʚɞ FOBIYA ʚɞ": 3839151,
           "em bé vịt": 3836970,
           "em bé sói": 3075844,
-          "MrAugust2886": 3071385,
+          "Augustist": 3071385,
           "Cậu Giời": 2869324,
           "Cúc Hoa Long Lanh": 2828496,
           "K2 419": 2052338,
@@ -255,7 +254,7 @@
           "hanubeast": 3932559,
           "Sầu Miu Miu": 1349684,
           "Andy Le": 1062089,
-          "MrAugust2886": 893557,
+          "Augustist": 893557,
           "Kimm Khánhhh": 525978
         }
       }
@@ -365,9 +364,9 @@
       "yc_sm": 0,
       "yc_hn": 0
     },
-    "MrAugust2886": {
+    "Augustist": {
       "rank": "R3",
-      "power": 59,
+      "power": 59.3,
       "yc_sm": 0,
       "yc_hn": 0
     },
@@ -846,13 +845,7 @@
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 60.5
-    },
-    "Augustist": {
-      "rank": "R3",
-      "yc_sm": 0,
-      "yc_hn": 0,
-      "power": 59.3
+      "power": 60.7
     },
     "Chỉ Huy 395721421": {
       "rank": "R3",
@@ -1033,6 +1026,12 @@
           },
           {
             "r": "R3",
+            "name": "Sting Chanh",
+            "power": 60.7,
+            "reason": ""
+          },
+          {
+            "r": "R3",
             "name": "em bé sói",
             "power": 60.5,
             "reason": ""
@@ -1066,15 +1065,15 @@
             "name": "ᵛᶰ Đậu Hũ",
             "power": 59.3,
             "reason": ""
-          },
+          }
+        ],
+        "subs": [
           {
             "r": "R3",
             "name": "PoMzzz",
             "power": 59.3,
             "reason": ""
-          }
-        ],
-        "subs": [
+          },
           {
             "r": "R3",
             "name": "Cúc Hoa Long Lanh",
