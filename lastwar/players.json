@@ -108,7 +108,8 @@
       "Cừu Phu Tử",
       "em bé sói",
       "Sting Chanh",
-      "Chỉ huy TcSnack"
+      "Chỉ huy TcSnack",
+      "3  洽北北"
     ],
     "R2": [
       "KhoaiiTây",
@@ -845,6 +846,12 @@
       "yc_sm": 0,
       "yc_hn": 0,
       "power": 60
+    },
+    "3  洽北北": {
+      "rank": "R3",
+      "yc_sm": 0,
+      "yc_hn": 0,
+      "note": "Guest - visiting clan, registered by Cuong for SM week of 2026-12-11 only"
     }
   },
   "next_lineup": {
@@ -967,9 +974,9 @@
           },
           {
             "r": "R3",
-            "name": "Cúc Hoa Long Lanh",
-            "power": 59,
-            "reason": ""
+            "name": "3  洽北北",
+            "power": null,
+            "reason": "guest (Cuong)"
           }
         ],
         "subs": [
@@ -983,6 +990,12 @@
           {
             "r": "R3",
             "name": "K2 419",
+            "power": 59,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Cúc Hoa Long Lanh",
             "power": 59,
             "reason": ""
           },
@@ -1028,12 +1041,6 @@
             "name": "Long Tướng Trĩ",
             "power": 55,
             "reason": ""
-          },
-          {
-            "r": "R2",
-            "name": "Bảo Anh 2011",
-            "power": 52,
-            "reason": ""
           }
         ],
         "dayoff": [],
@@ -1044,6 +1051,12 @@
         "time": "18:30 ICT",
         "period": "evening 18:30",
         "waiting": [
+          {
+            "r": "R2",
+            "name": "Bảo Anh 2011",
+            "power": 52,
+            "reason": ""
+          },
           {
             "r": "R3",
             "name": "KYLEPHAM2401",
