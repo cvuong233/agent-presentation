@@ -109,7 +109,7 @@
       "em bé sói",
       "Sting Chanh",
       "Chỉ huy TcSnack",
-      "3  洽北北"
+      "Hồng hài dón"
     ],
     "R2": [
       "KhoaiiTây",
@@ -121,8 +121,8 @@
     ],
     "R1": [
       "洋芋片片 NCT2",
-      "Hồng hài dón",
-      "一程 ໃᘏᗢ Miu"
+      "一程 ໃᘏᗢ Miu",
+      "3  洽北北"
     ]
   },
   "last_matches": {
@@ -800,7 +800,7 @@
       "power": 74
     },
     "Hồng hài dón": {
-      "rank": "R1",
+      "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
       "power": 58
@@ -848,7 +848,7 @@
       "power": 60
     },
     "3  洽北北": {
-      "rank": "R3",
+      "rank": "R1",
       "yc_sm": 0,
       "yc_hn": 0,
       "note": "Guest - visiting clan, registered by Cuong for SM week of 2026-12-11 only"
@@ -973,7 +973,7 @@
             "reason": ""
           },
           {
-            "r": "R3",
+            "r": "R1",
             "name": "3  洽北北",
             "power": null,
             "reason": "guest (Cuong)"
@@ -1000,7 +1000,7 @@
             "reason": ""
           },
           {
-            "r": "R1",
+            "r": "R3",
             "name": "Hồng hài dón",
             "power": 58,
             "reason": ""
@@ -1398,7 +1398,7 @@
             "reason": ""
           },
           {
-            "r": "R1",
+            "r": "R3",
             "name": "Hồng hài dón",
             "power": 58,
             "reason": ""
