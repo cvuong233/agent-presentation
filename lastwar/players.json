@@ -442,7 +442,8 @@
       "yc_hn": 0,
       "yc_sm": 0,
       "force_sub": true,
-      "note": "Subs only (SM & HN) from week of 2026-12-17 by Cuong - until further notice"
+      "note": "HN ban for week of 2026-12-17/18 (by Cuong 2026-12-10) - expires Sat 2026-12-19",
+      "ban_hn_until": "2026-12-19"
     },
     "No CommenT": {
       "rank": "R3"
