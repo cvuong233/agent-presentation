@@ -440,7 +440,9 @@
       "rank": "R3",
       "power": 60.5,
       "yc_hn": 0,
-      "yc_sm": 0
+      "yc_sm": 0,
+      "force_sub": true,
+      "note": "Subs only (SM & HN) from week of 2026-12-17 by Cuong - until further notice"
     },
     "No CommenT": {
       "rank": "R3"
