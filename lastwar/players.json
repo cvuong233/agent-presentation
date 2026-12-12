@@ -2,12 +2,12 @@
   "meta": {
     "clan": "Mates",
     "game": "Last War VN",
-    "updated": "2026-12-09",
+    "updated": "2026-12-12",
     "notes": "C V = cường khùng (R4). SM = Bão Sa Mạc (Desert Storm). HN = Bão Hẻm Núi (Canyon Storm). Official model: last_matches = history, next_lineup = editable upcoming lineup. Both battles use 20 main / 10 subs. Lineup sorted by squad power descending. Fixed players (fixed=A/B) are auto-registered into their team each week using their stored power.",
-    "updated_hn_a": "2026-12-07",
-    "updated_hn_b": "2026-12-07",
-    "updated_sm_b": "2026-12-09",
-    "updated_sm_a": "2026-12-09"
+    "updated_hn_a": "2026-12-12",
+    "updated_hn_b": "2026-12-12",
+    "updated_sm_b": "2026-12-12",
+    "updated_sm_a": "2026-12-12"
   },
   "ranks": {
     "R5": [
@@ -68,7 +68,7 @@
       "em bé vịt",
       "ᵛᶰ Đậu Hũ",
       "Roronoa Chanh",
-      "Cừu Phu Tử",
+      "em bé cừu",
       "khánhthỏ",
       "Nhím tóc xù",
       "NgocNamBoss",
@@ -105,7 +105,7 @@
       "Hương Siro",
       "War Soldier 01",
       "Snackkiee",
-      "Cừu Phu Tử",
+      "em bé cừu",
       "em bé sói",
       "Sting Chanh",
       "Chỉ huy TcSnack",
@@ -128,134 +128,133 @@
   "last_matches": {
     "sm": {
       "A": {
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "slot": "evening 18:30",
         "scores": {
-          "PTKhang RiO": 7040531,
-          "Deptraitube2012": 5862928,
-          "Sting Chanh": 5610403,
-          "Lerxinhiu": 5462256,
-          "LinLin": 5409310,
-          "ZzBMT47zz": 5310623,
-          "Thiện phương": 5063356,
-          "Cừu Phu Tử": 4497452,
-          "Như Hoa cô nương": 4433898,
-          "PoMzzz": 3874827,
-          "ʚɞ FOBIYA ʚɞ": 3839151,
-          "em bé vịt": 3836970,
-          "em bé sói": 3075844,
-          "Augustist": 3071385,
-          "Cậu Giời": 2869324,
-          "Cúc Hoa Long Lanh": 2828496,
-          "K2 419": 2052338,
-          "RùaNgáo": 1958923,
-          "Hồng hài dón": 1763901,
-          "n3g00": 1338780,
-          "Bắp đại ca": 1330488,
-          "凱棓 Nct2": 1068719,
-          "tâm1980": 941574,
-          "Long Tướng Trĩ": 729637,
-          "zdevils": 724950,
-          "Mèoo siêu nhân": 376062,
-          "休閒兔OoO Thỏ": 1470
+          "3  洽北北": 9225816,
+          "Thiện phương": 7374864,
+          "Như Hoa cô nương": 6769586,
+          "PTKhang RiO": 6761902,
+          "Lerxinhiu": 4597956,
+          "LinLin": 4590707,
+          "ZzBMT47zz": 4587992,
+          "em bé cừu": 4399832,
+          "Deptraitube2012": 4300317,
+          "Augustist": 4054989,
+          "zdevils": 3926724,
+          "ʚɞ FOBIYA ʚɞ": 3739388,
+          "em bé vịt": 3553370,
+          "Chỉ huy TcSnack": 3539486,
+          "PoMzzz": 3146788,
+          "Sting Chanh": 2625112,
+          "em bé sói": 2387709,
+          "Hồng hài dón": 2289701,
+          "Cúc Hoa Long Lanh": 2053451,
+          "Bắp đại ca": 1941359,
+          "Cậu Giời": 1248142,
+          "Mèoo siêu nhân": 1099245,
+          "tâm1980": 958789,
+          "Lemon檸檬NCT": 942113,
+          "Amber粉粉泡芙": 558031,
+          "休閒兔OoO Thỏ": 411499,
+          "K2 419": 61392
         }
       },
       "B": {
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "slot": "morning 08:30",
         "scores": {
-          "一程 ໃᘏᗢ Miu": 6788285,
-          "Hải Anh 0612": 4308940,
-          "Rymi68": 3612963,
-          "Bơ Bắp 1": 3612391,
-          "63 TiềnGiang": 3157602,
-          "eMorgenröte": 2879933,
-          "Thanhh Tân": 2771798,
-          "ÒÓO": 2692314,
-          "sửa máy promax": 2575602,
-          "Nhím tóc xù": 2565753,
-          "War Soldier 01": 2519510,
-          "Lê mina": 2403398,
-          "Marines Malevolent": 2293455,
-          "danhoanh": 2205832,
-          "Clone or Souly౨ৎ": 2186680,
-          "Trai Cầu Tõm": 1802768,
-          "Andy Le": 1775361,
-          "KhoaiiTây": 1455742,
-          "ᵛᶰ Đậu Hũ": 1289064,
-          "Phạm khánhh": 986678,
-          "Kendy Nguyên 86": 744140,
-          "trĩ yêu mình em": 722903,
-          "Nguyenngoctuan": 312120,
-          "SanTa 1386": 299194,
-          "Aaaluan": 259112,
-          "Chivas2026": 206936
+          "Rymi68": 8817998,
+          "Bơ Bắp 1": 7472582,
+          "Bạch Long Mã": 6869298,
+          "eMorgenröte": 5041811,
+          "63 TiềnGiang": 4896033,
+          "sửa máy promax": 4879205,
+          "Hải Anh 0612": 4812388,
+          "Sầu Miu Miu": 4153768,
+          "RùaNgáo": 3469928,
+          "SanTa 1386": 2715617,
+          "ÒÓO": 2641234,
+          "War Soldier 01": 2622390,
+          "KhoaiiTây": 2525536,
+          "ᵛᶰ Đậu Hũ": 2520837,
+          "Kendy Nguyên 86": 2190196,
+          "Andy Le": 1863527,
+          "hanubeast": 1734414,
+          "Đập Chai": 1688843,
+          "Trai Cầu Tõm": 1474456,
+          "Marines Malevolent": 1311526,
+          "Phạm khánhh": 1253324,
+          "trĩ yêu mình em": 1051513,
+          "NgocNamBoss": 964892,
+          "Nguyenngoctuan": 850272,
+          "Kimm Khánhhh": 522218
         }
       }
     },
     "hn": {
       "A": {
-        "date": "2026-12-03",
+        "date": "2026-12-10",
         "slot": "night 21:30",
         "scores": {
-          "Rymi68": 14525120,
-          "PTKhang RiO": 10340786,
-          "zdevils": 10186018,
-          "Thiện phương": 9645553,
-          "Deptraitube2012": 9305342,
-          "ZzBMT47zz": 9237674,
-          "Như Hoa cô nương": 8932428,
-          "em bé vịt": 6405088,
-          "Cừu Phu Tử": 6126818,
-          "Lerxinhiu": 5945326,
-          "LinLin": 5291620,
-          "Cậu Giời": 5018772,
-          "Cúc Hoa Long Lanh": 4970565,
-          "em bé sói": 4945350,
-          "PoMzzz": 4114038,
-          "cường khùng": 3822734,
-          "Mèoo siêu nhân": 3156015,
-          "RùaNgáo": 3104892,
-          "凱棓 Nct2": 2994332,
-          "sửa máy promax": 2372708,
-          "Amber粉粉泡芙": 1823890,
-          "ʚɞ FOBIYA ʚɞ": 1706432,
-          "tâm1980": 1490624,
-          "Lemon檸檬NCT": 1396909,
-          "K2 419": 1367308,
-          "Hồng hài dón": 913853,
-          "Nhím tóc xù": 840912,
-          "Đập Chai": 766276
+          "em bé cừu": 14351948,
+          "PTKhang RiO": 13436694,
+          "cường khùng": 13120894,
+          "Deptraitube2012": 13089732,
+          "zdevils": 12087016,
+          "em bé vịt": 12028296,
+          "ᵛᶰ Đậu Hũ": 11931421,
+          "Như Hoa cô nương": 10953950,
+          "ZzBMT47zz": 10867276,
+          "sửa máy promax": 10000944,
+          "Bắp đại ca": 8596598,
+          "Cậu Giời": 8476406,
+          "Mèoo siêu nhân": 8200109,
+          "Rymi68": 7996940,
+          "Sting Chanh": 7954161,
+          "LinLin": 7879474,
+          "Cúc Hoa Long Lanh": 6968547,
+          "Lerxinhiu": 6097528,
+          "Chỉ huy TcSnack": 6086004,
+          "ʚɞ FOBIYA ʚɞ": 4494908,
+          "Đập Chai": 3258179,
+          "Thiện phương": 3180120,
+          "tâm1980": 2634628,
+          "PoMzzz": 2093758,
+          "Nguyenngoctuan": 1390408,
+          "Long Tướng Trĩ": 1127989,
+          "M A T E": 606956,
+          "em bé sói": 170632
         }
       },
       "B": {
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "slot": "morning 08:30",
         "scores": {
-          "Bạch Long Mã": 13893396,
-          "一程 ໃᘏᗢ Miu": 13280200,
-          "ᵛᶰ Đậu Hũ": 11215934,
-          "NgocNamBoss": 10676591,
-          "ÒÓO": 9104671,
-          "eMorgenröte": 8992690,
-          "Thanhh Tân": 8961306,
-          "63 TiềnGiang": 8736952,
-          "Hải Anh 0612": 8481023,
-          "Sting Chanh": 7749605,
-          "休閒兔OoO Thỏ": 7418166,
-          "Phạm khánhh": 7256596,
-          "KhoaiiTây": 6372662,
-          "Clone or Souly౨ৎ": 6296565,
-          "Marines Malevolent": 6138612,
-          "Bơ Bắp 1": 6042972,
-          "SanTa 1386": 5538529,
-          "Kendy Nguyên 86": 5220811,
-          "trĩ yêu mình em": 4779967,
-          "hanubeast": 3932559,
-          "Sầu Miu Miu": 1349684,
-          "Andy Le": 1062089,
-          "Augustist": 893557,
-          "Kimm Khánhhh": 525978
+          "Bạch Long Mã": 10902442,
+          "Bơ Bắp 1": 10512192,
+          "63 TiềnGiang": 9404238,
+          "Clone or Souly౨ৎ": 7917320,
+          "eMorgenröte": 7814268,
+          "ÒÓO": 7542590,
+          "Hải Anh 0612": 7428959,
+          "Kendy Nguyên 86": 7019954,
+          "Augustist": 6721260,
+          "Phạm khánhh": 5733330,
+          "Thanhh Tân": 5704610,
+          "Sầu Miu Miu": 5428206,
+          "Idrisali": 5006732,
+          "KhoaiiTây": 4795657,
+          "Marines Malevolent": 4542565,
+          "Andy Le": 4197692,
+          "NgocNamBoss": 3352822,
+          "Trai Cầu Tõm": 3174164,
+          "RùaNgáo": 3078084,
+          "Amber粉粉泡芙": 2420514,
+          "Chivas2026": 1453425,
+          "trĩ yêu mình em": 956050,
+          "休閒兔OoO Thỏ": 942024,
+          "Kimm Khánhhh": 228386
         }
       }
     }
@@ -270,8 +269,9 @@
     "cường khùng": {
       "rank": "R4",
       "fixed": "A",
-      "yc_sm": 1,
-      "yc_hn": 0
+      "yc_sm": 2,
+      "yc_hn": 0,
+      "note": "SM ban (yc_sm=2 after SM 2026-12-10/12) - expires Sat 2026-12-19"
     },
     "LinLin": {
       "rank": "R4",
@@ -554,7 +554,7 @@
     "Clone or Souly౨ৎ": {
       "rank": "R3",
       "power": 59,
-      "yc_sm": 0,
+      "yc_sm": 1,
       "yc_hn": 0
     },
     "PoMzzz": {
@@ -599,7 +599,7 @@
       "yc_sm": 0,
       "yc_hn": 0
     },
-    "Cừu Phu Tử": {
+    "em bé cừu": {
       "rank": "R3",
       "power": 62.2,
       "yc_sm": 0,
@@ -623,7 +623,7 @@
       "rank": "R3",
       "note": "",
       "power": 57.3,
-      "yc_sm": 1,
+      "yc_sm": 0,
       "yc_hn": 0
     },
     "KhoaiiTây": {
@@ -700,7 +700,7 @@
     },
     "n3g00": {
       "rank": "R3",
-      "yc_sm": 0,
+      "yc_sm": 1,
       "yc_hn": 0,
       "power": 59.5
     },
@@ -719,9 +719,7 @@
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 59,
-      "ban_hn_until": "2026-12-12",
-      "note": "HN ban for week of 2026-12-10/11 (by Cuong 2026-12-03) - expires Sat 2026-12-12"
+      "power": 59
     },
     "Andy Le": {
       "rank": "R3",
@@ -772,7 +770,7 @@
     },
     "Idrisali": {
       "rank": "R3",
-      "yc_sm": 0,
+      "yc_sm": 1,
       "yc_hn": 0,
       "power": 57
     },
@@ -867,14 +865,14 @@
           },
           {
             "r": "R4",
-            "name": "cường khùng",
-            "power": null,
+            "name": "LinLin",
+            "power": 63,
             "reason": "R4"
           },
           {
             "r": "R4",
-            "name": "LinLin",
-            "power": 62,
+            "name": "zdevils",
+            "power": 60,
             "reason": "R4"
           },
           {
@@ -886,13 +884,7 @@
           {
             "r": "R4",
             "name": "ZzBMT47zz",
-            "power": 64,
-            "reason": "R4"
-          },
-          {
-            "r": "R4",
-            "name": "ʚɞ FOBIYA ʚɞ",
-            "power": 63.0,
+            "power": 65,
             "reason": "R4"
           },
           {
@@ -902,169 +894,21 @@
             "reason": "R4"
           },
           {
-            "r": "R1",
-            "name": "3  洽北北",
-            "power": 82,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Deptraitube2012",
-            "power": 65,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Thiện phương",
-            "power": 63,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Cừu Phu Tử",
-            "power": 62.2,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "em bé vịt",
-            "power": 62.1,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Sting Chanh",
-            "power": 61,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "em bé sói",
-            "power": 60.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Cậu Giời",
-            "power": 60.4,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Chỉ huy TcSnack",
-            "power": 60,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Augustist",
-            "power": 60,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Bắp đại ca",
-            "power": 59.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "n3g00",
-            "power": 59.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "PoMzzz",
-            "power": 59.5,
-            "reason": ""
-          }
-        ],
-        "subs": [
-          {
             "r": "R4",
-            "name": "zdevils",
-            "power": 60,
-            "reason": "dự bị",
-            "vol_sub": true
-          },
-          {
-            "r": "R3",
-            "name": "K2 419",
-            "power": 59,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Cúc Hoa Long Lanh",
-            "power": 59,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Hồng hài dón",
-            "power": 58,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "tâm1980",
-            "power": 57,
-            "reason": "dự bị",
-            "vol_sub": true
-          },
-          {
-            "r": "R3",
-            "name": "Lemon檸檬NCT",
-            "power": 56.7,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Amber粉粉泡芙",
-            "power": 56.12,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Mèoo siêu nhân",
-            "power": 56,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "休閒兔OoO Thỏ",
-            "power": 56,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Long Tướng Trĩ",
-            "power": 55,
-            "reason": ""
+            "name": "ʚɞ FOBIYA ʚɞ",
+            "power": 63.0,
+            "reason": "R4"
           }
         ],
+        "subs": [],
         "dayoff": [],
         "slot": "A",
         "maxMain": 20,
         "maxSubs": 10,
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "time": "18:30 ICT",
         "period": "evening 18:30",
-        "waiting": [
-          {
-            "r": "R2",
-            "name": "Bảo Anh 2011",
-            "power": 52,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "KYLEPHAM2401",
-            "power": 49,
-            "reason": ""
-          }
-        ]
+        "waiting": []
       },
       "B": {
         "main": [
@@ -1079,183 +923,14 @@
             "name": "Hải Anh 0612",
             "power": 59,
             "reason": "R4"
-          },
-          {
-            "r": "R3",
-            "name": "Bạch Long Mã",
-            "power": 63,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Bơ Bắp 1",
-            "power": 61,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "sửa máy promax",
-            "power": 60.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "eMorgenröte",
-            "power": 59.8,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "ᵛᶰ Đậu Hũ",
-            "power": 59.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "63 TiềnGiang",
-            "power": 59,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Clone or Souly౨ৎ",
-            "power": 59,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Kendy Nguyên 86",
-            "power": 58.9,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "ÒÓO",
-            "power": 58,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "War Soldier 01",
-            "power": 58,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "RùaNgáo",
-            "power": 57.7,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Idrisali",
-            "power": 57,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "trĩ yêu mình em",
-            "power": 56.7,
-            "reason": ""
-          },
-          {
-            "r": "R2",
-            "name": "KhoaiiTây",
-            "power": 56.3,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Phạm khánhh",
-            "power": 56,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Đập Chai",
-            "power": 56,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Andy Le",
-            "power": 55.8,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Marines Malevolent",
-            "power": 55.6,
-            "reason": ""
           }
         ],
-        "subs": [
-          {
-            "r": "R3",
-            "name": "Sầu Miu Miu",
-            "power": 57.3,
-            "reason": "yc=1"
-          },
-          {
-            "r": "R3",
-            "name": "Thanhh Tân",
-            "power": 55,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Trai Cầu Tõm",
-            "power": 54.6,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Chivas2026",
-            "power": 54.6,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "SanTa 1386",
-            "power": 54.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "NgocNamBoss",
-            "power": 53.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Kimm Khánhhh",
-            "power": 53.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Nguyenngoctuan",
-            "power": 53,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "hanubeast",
-            "power": 53,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Aaaluan",
-            "power": 51.3,
-            "reason": ""
-          }
-        ],
+        "subs": [],
         "dayoff": [],
         "slot": "B",
         "maxMain": 20,
         "maxSubs": 10,
-        "date": "2026-12-12",
+        "date": "2026-12-19",
         "time": "08:30 ICT",
         "period": "morning 08:30",
         "waiting": []
@@ -1308,145 +983,23 @@
           },
           {
             "r": "R4",
-            "name": "ʚɞ FOBIYA ʚɞ",
-            "power": 63.0,
-            "reason": "R4"
-          },
-          {
-            "r": "R4",
             "name": "Như Hoa cô nương",
             "power": 59,
             "reason": "R4"
           },
           {
-            "r": "R3",
-            "name": "Deptraitube2012",
-            "power": 65,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Thiện phương",
-            "power": 63,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "em bé vịt",
-            "power": 62.1,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Cừu Phu Tử",
-            "power": 62,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Sting Chanh",
-            "power": 60.7,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "em bé sói",
-            "power": 60.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "sửa máy promax",
-            "power": 60.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Cậu Giời",
-            "power": 60.4,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Chỉ huy TcSnack",
-            "power": 60,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Bắp đại ca",
-            "power": 59.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "ᵛᶰ Đậu Hũ",
-            "power": 59.3,
-            "reason": ""
+            "r": "R4",
+            "name": "ʚɞ FOBIYA ʚɞ",
+            "power": 63.0,
+            "reason": "R4"
           }
         ],
-        "subs": [
-          {
-            "r": "R3",
-            "name": "PoMzzz",
-            "power": 59.3,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Cúc Hoa Long Lanh",
-            "power": 59,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Hồng hài dón",
-            "power": 58,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "tâm1980",
-            "power": 57,
-            "reason": "dự bị",
-            "vol_sub": true
-          },
-          {
-            "r": "R3",
-            "name": "Đập Chai",
-            "power": 56,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "M A T E",
-            "power": 56,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Mèoo siêu nhân",
-            "power": 55.6,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Long Tướng Trĩ",
-            "power": 55,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Nguyenngoctuan",
-            "power": 53,
-            "reason": ""
-          }
-        ],
+        "subs": [],
         "dayoff": [],
         "slot": "A",
         "maxMain": 20,
         "maxSubs": 10,
-        "date": "2026-12-10",
+        "date": "2026-12-17",
         "time": "21:30 ICT",
         "period": "night 21:30",
         "waiting": []
@@ -1456,191 +1009,21 @@
           {
             "r": "R4",
             "name": "Hải Anh 0612",
-            "power": 58,
-            "reason": "R4"
-          },
-          {
-            "r": "R3",
-            "name": "Bạch Long Mã",
-            "power": 63,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Bơ Bắp 1",
-            "power": 61,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "eMorgenröte",
-            "power": 59.7,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Augustist",
-            "power": 59.3,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "63 TiềnGiang",
             "power": 59,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Kendy Nguyên 86",
-            "power": 58.8,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Clone or Souly౨ৎ",
-            "power": 58.8,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "ÒÓO",
-            "power": 58,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "RùaNgáo",
-            "power": 57.7,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Sầu Miu Miu",
-            "power": 57.2,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Idrisali",
-            "power": 56.9,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "休閒兔OoO Thỏ",
-            "power": 56.35,
-            "reason": ""
-          },
-          {
-            "r": "R2",
-            "name": "KhoaiiTây",
-            "power": 56.3,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Amber粉粉泡芙",
-            "power": 56.13,
-            "reason": "",
-            "flex": true
-          },
-          {
-            "r": "R3",
-            "name": "Phạm khánhh",
-            "power": 56,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "trĩ yêu mình em",
-            "power": 56,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Andy Le",
-            "power": 55.8,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Marines Malevolent",
-            "power": 55.6,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Thanhh Tân",
-            "power": 55,
-            "reason": ""
+            "reason": "R4"
           }
         ],
-        "subs": [
-          {
-            "r": "R3",
-            "name": "Trai Cầu Tõm",
-            "power": 54.6,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Chivas2026",
-            "power": 54.6,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "danhoanh",
-            "power": 54,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "SanTa 1386",
-            "power": 54,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "NgocNamBoss",
-            "power": 53.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Kimm Khánhhh",
-            "power": 53.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "hanubeast",
-            "power": 53,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Aaaluan",
-            "power": 51.3,
-            "reason": ""
-          }
-        ],
+        "subs": [],
         "dayoff": [],
         "slot": "B",
         "maxMain": 20,
         "maxSubs": 10,
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "time": "08:30 ICT",
         "period": "morning 08:30",
         "waiting": []
       }
     }
   },
-  "recent_removed": [
-    {
-      "name": "凱棓 Nct2",
-      "reason": "switched to [JuOg] tag (left clan)",
-      "date": "2026-12-07"
-    }
-  ]
+  "recent_removed": []
 }
