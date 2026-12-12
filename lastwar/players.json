@@ -269,9 +269,8 @@
     "cường khùng": {
       "rank": "R4",
       "fixed": "A",
-      "yc_sm": 2,
-      "yc_hn": 0,
-      "note": "SM ban (yc_sm=2 after SM 2026-12-10/12) - expires Sat 2026-12-19"
+      "yc_sm": 1,
+      "yc_hn": 0
     },
     "LinLin": {
       "rank": "R4",
@@ -862,6 +861,12 @@
             "name": "Lerxinhiu",
             "power": null,
             "reason": "R5"
+          },
+          {
+            "r": "R4",
+            "name": "cường khùng",
+            "power": null,
+            "reason": "R4"
           },
           {
             "r": "R4",

@@ -86,7 +86,7 @@ Consequences of the resulting value:
 |---|---|---|
 | `0` | Clean | Normal eligible pool — main or subs by power, as usual |
 | `1` | One warning | **Forced into `subs[]`** as penalty. Still registered, still eligible to play. **Exception: R4/R5 keep their main slot** — the card is still recorded and still counts toward a ban. |
-| `2` | Second warning | **BANNED for 1 week** from that battle type. Removed from `main[]`, `subs[]`, and waiting list. Ban expires the following **Saturday**; they may re-register the week after, starting at `yc = 0`. |
+| `2` | Second warning | **BANNED for 1 week** from that battle type. Removed from `main[]`, `subs[]`, and waiting list. Ban expires the following **Saturday**; they may re-register the week after, starting at `yc = 0`. **Exception: R4/R5 are never banned** — their count stays at `1` (cap), they keep their fixed main slot. |
 
 ### The rule that keeps getting broken
 
@@ -154,7 +154,7 @@ Two misses back to back, nothing in between. Banned: removed from HN main, subs,
    `yc += 1` **only if their `yc` going into this battle was already `1`**. If it was `0`, leave it
    at `0` — a power-bumped or voluntary sub owes no attendance.
 5. Clear any ban whose expiry Saturday has passed (`yc = 0`, drop the `note`).
-6. Only now, apply the lineup effects: `yc = 1` → subs (except R4/R5, who stay in main), `yc = 2` → removed from all pools.
+6. Only now, apply the lineup effects: `yc = 1` → subs (except R4/R5, who stay in main), `yc = 2` → removed from all pools. R4/R5 never reach `yc = 2`: a second consecutive miss leaves them at `yc = 1`, no ban.
 7. Reset that slot's lineup for the next cycle — see [Lineup Reset](#lineup-reset).
 
 ## Fixed Players
