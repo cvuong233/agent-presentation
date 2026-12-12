@@ -85,7 +85,7 @@ Consequences of the resulting value:
 | Value | Meaning | Lineup effect for the next battle of that type |
 |---|---|---|
 | `0` | Clean | Normal eligible pool — main or subs by power, as usual |
-| `1` | One warning | **Forced into `subs[]`** as penalty. Still registered, still eligible to play. **Exception: R4/R5 keep their main slot** — the card is still recorded and still counts toward a ban. |
+| `1` | One warning | **Forced into `subs[]`** as penalty. Still registered, still eligible to play. **Exception: R4/R5 keep their main slot** — the card is still recorded, but R4/R5 are never banned. |
 | `2` | Second warning | **BANNED for 1 week** from that battle type. Removed from `main[]`, `subs[]`, and waiting list. Ban expires the following **Saturday**; they may re-register the week after, starting at `yc = 0`. **Exception: R4/R5 are never banned** — their count stays at `1` (cap), they keep their fixed main slot. |
 
 ### The rule that keeps getting broken
