@@ -27,6 +27,7 @@ Moved off GitHub Pages — the page now lives in its own Vercel deployment
   - `main[]`
   - `subs[]`
   - `dayoff[]`
+  - HN only, optional: `faction` + `faction_date` (see [Strategy map](#strategy-map))
 - Top-level **`recent_removed[]`** = players recently removed from lineup; show once, then clear next lineup cycle
 - **`players[name].yc_sm`** / **`players[name].yc_hn`** = yellow card count for that battle type (`0`, `1`, or `2`). See [Yellow Card (YC) Rules](#yellow-card-yc-rules).
 - Remove old concepts from active use:
@@ -35,6 +36,19 @@ Moved off GitHub Pages — the page now lives in its own Vercel deployment
   - no slot assignment logic (`sm_team` / `hn_team`) driving lineup rebuilds
   - no `cm` (consecutive miss) tracking — replaced entirely by `yc_sm` / `yc_hn`
 - **`last_matches`** is kept as the record of who actually played. It is the *only* evidence used to decide YC resets and YC increments — a name in `last_matches.[sm|hn].[A|B].scores` means that player played.
+
+## Strategy map
+The lineup page builds each task force's battlefield plan itself from `main[]`, ranking players by
+their stored first-squad `power` (players with no power are treated as strongest and flagged). Nothing
+about individual positions is stored here.
+
+- **SM:** the plan appears automatically once SM registration closes (Thu 9am). No data needed.
+- **HN:** the plan appears only once that slot's side is confirmed. Set it on
+  `next_lineup.hn.[A|B]`:
+  - `"faction": "dawn"` (Dawnbreakers, two alliances) or `"rule"` (Rulebringers, one alliance)
+  - `"faction_date": "<that slot's date>"` — must equal the slot's `date`; a mismatched (stale) side is ignored
+- Setting `faction` is **not** a lineup change, so it's allowed after the lineup locks.
+- A scheduled task asks the user for both sides every Tuesday after HN registration closes.
 
 ## Official Lineup Rules
 - **Main capacity:** 20
@@ -195,6 +209,7 @@ After a result for `[sm|hn].[A|B]` is recorded and YC is applied (see *Processin
 2. Re-insert that slot's fixed players (`players[name].fixed`, per battle type if it's a dict) with their stored power.
 3. Apply YC lineup effects: `yc = 1` → `subs[]` (R4/R5 stay in `main[]`), `yc = 2` → not inserted (banned).
 4. Set the slot's `date` to next week's battle date.
+5. HN only: delete `faction` and `faction_date` (next week's side is asked for again).
 
 ## Official Workflow
 1. When a battle result comes in, the bot records it, applies YC, and resets that slot's lineup (see *Lineup Reset*)
