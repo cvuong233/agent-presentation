@@ -264,13 +264,15 @@
       "rank": "R5",
       "fixed": "A",
       "yc_sm": 0,
-      "yc_hn": 0
+      "yc_hn": 0,
+      "power": 63
     },
     "cường khùng": {
       "rank": "R4",
       "fixed": "A",
       "yc_sm": 1,
-      "yc_hn": 0
+      "yc_hn": 0,
+      "power": 61
     },
     "LinLin": {
       "rank": "R4",
@@ -517,7 +519,8 @@
       "rank": "R4",
       "fixed": "A",
       "yc_sm": 0,
-      "yc_hn": 0
+      "yc_hn": 0,
+      "power": 68
     },
     "Deptraitube2012": {
       "rank": "R3",
@@ -859,13 +862,13 @@
           {
             "r": "R5",
             "name": "Lerxinhiu",
-            "power": null,
+            "power": 63,
             "reason": "R5"
           },
           {
             "r": "R4",
             "name": "cường khùng",
-            "power": null,
+            "power": 61,
             "reason": "R4"
           },
           {
@@ -883,7 +886,7 @@
           {
             "r": "R4",
             "name": "PTKhang RiO",
-            "power": null,
+            "power": 68,
             "reason": "R4"
           },
           {
@@ -947,13 +950,13 @@
           {
             "r": "R5",
             "name": "Lerxinhiu",
-            "power": null,
+            "power": 63,
             "reason": "R5"
           },
           {
             "r": "R4",
             "name": "cường khùng",
-            "power": null,
+            "power": 61,
             "reason": "R4"
           },
           {
@@ -977,7 +980,7 @@
           {
             "r": "R4",
             "name": "PTKhang RiO",
-            "power": null,
+            "power": 68,
             "reason": "R4"
           },
           {
