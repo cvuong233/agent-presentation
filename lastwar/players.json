@@ -859,7 +859,9 @@
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 53
+      "power": 53,
+      "banned": true,
+      "note": "Banned from registering (SM & HN) by Cuong 2026-12-16 - until further notice"
     }
   },
   "next_lineup": {
@@ -1031,12 +1033,6 @@
             "r": "R3",
             "name": "Long Tướng Trĩ",
             "power": 55,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "anh thợ sửa máy",
-            "power": 53,
             "reason": ""
           },
           {
