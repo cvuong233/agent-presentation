@@ -1137,7 +1137,9 @@
         "date": "2026-12-17",
         "time": "21:30 ICT",
         "period": "night 21:30",
-        "waiting": []
+        "waiting": [],
+        "faction": "dawn",
+        "faction_date": "2026-12-17"
       },
       "B": {
         "main": [
@@ -1277,7 +1279,9 @@
         "date": "2026-12-18",
         "time": "08:30 ICT",
         "period": "morning 08:30",
-        "waiting": []
+        "waiting": [],
+        "faction": "dawn",
+        "faction_date": "2026-12-18"
       }
     }
   },
