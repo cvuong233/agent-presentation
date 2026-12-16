@@ -960,6 +960,12 @@
           },
           {
             "r": "R3",
+            "name": "ᵛᶰ Đậu Hũ",
+            "power": 60.5,
+            "reason": ""
+          },
+          {
+            "r": "R3",
             "name": "Augustist",
             "power": 60,
             "reason": ""
@@ -981,12 +987,6 @@
             "name": "PoMzzz",
             "power": 60,
             "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Hồng hài dón",
-            "power": 59,
-            "reason": ""
           }
         ],
         "subs": [
@@ -996,6 +996,12 @@
             "power": 61,
             "reason": "dự bị",
             "vol_sub": true
+          },
+          {
+            "r": "R3",
+            "name": "Hồng hài dón",
+            "power": 59,
+            "reason": ""
           },
           {
             "r": "R3",
@@ -1091,12 +1097,6 @@
           },
           {
             "r": "R3",
-            "name": "ᵛᶰ Đậu Hũ",
-            "power": 60.5,
-            "reason": ""
-          },
-          {
-            "r": "R3",
             "name": "Kendy Nguyên 86",
             "power": 60.4,
             "reason": ""
@@ -1178,6 +1178,12 @@
             "name": "danhoanh",
             "power": 55,
             "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Nguyenngoctuan",
+            "power": 54,
+            "reason": ""
           }
         ],
         "subs": [
@@ -1198,12 +1204,6 @@
             "name": "Idrisali",
             "power": 57.3,
             "reason": "yc=1"
-          },
-          {
-            "r": "R3",
-            "name": "Nguyenngoctuan",
-            "power": 54,
-            "reason": ""
           },
           {
             "r": "R3",
