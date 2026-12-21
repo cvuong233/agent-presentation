@@ -1041,6 +1041,12 @@
           },
           {
             "r": "R3",
+            "name": "Chỉ huy TcSnack",
+            "power": 61.5,
+            "reason": ""
+          },
+          {
+            "r": "R3",
             "name": "em bé sói",
             "power": 61.3,
             "reason": ""
@@ -1068,18 +1074,18 @@
             "name": "ᵛᶰ Đậu Hũ",
             "power": 61,
             "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "PoMzzz",
-            "power": 61,
-            "reason": ""
           }
         ],
         "subs": [
           {
             "r": "R3",
             "name": "sửa máy promax",
+            "power": 61,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "PoMzzz",
             "power": 61,
             "reason": ""
           },
