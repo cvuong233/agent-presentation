@@ -211,6 +211,8 @@ After a result for `[sm|hn].[A|B]` is recorded and YC is applied (see *Processin
 4. Set the slot's `date` to next week's battle date.
 5. HN only: delete `faction` and `faction_date` (next week's side is asked for again).
 
+**Registration arrives before last week's result:** if a new week's registration must be entered while that battle type's result is still missing, copy the old slot lineups to `pending_results.[sm|hn].[A|B]` first, then reset and register. When the result arrives, apply YC against `pending_results` (not the new lineup), then delete it.
+
 ## Official Workflow
 1. When a battle result comes in, the bot records it, applies YC, and resets that slot's lineup (see *Lineup Reset*)
 2. Players text in: name, battle, team, and their current first squad power
