@@ -54,6 +54,7 @@ about individual positions is stored here.
 - **Main capacity:** 20
 - **Sub capacity:** 10
 - **Selection order:** by squad power descending — stronger players in main, weaker in subs
+- **Same power:** whoever registered first goes first (earlier comment time wins the higher spot)
 - **Registration:** players register fresh each week with their current main squad power
 - **Incomplete registrations don't count:** a comment must state both the **team (A/B)** and the **first squad power**. If either is missing (e.g. `55 air` with no team, or `Team A` with no power), the player is **not registered** — don't guess or fill it in.
 - **Registering on someone else's behalf is allowed** (e.g. `đăng ký cho Bạch Long Mã bay 60M team B`), as long as it names the player, team and power.
