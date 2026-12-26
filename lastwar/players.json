@@ -1112,18 +1112,6 @@
             "reason": ""
           },
           {
-            "r": "R2",
-            "name": "KhoaiiTây",
-            "power": 58.2,
-            "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "Sầu Miu Miu",
-            "power": 58,
-            "reason": ""
-          },
-          {
             "r": "R3",
             "name": "Phạm khánhh",
             "power": 58,
@@ -1164,15 +1152,6 @@
             "name": "Đập Chai",
             "power": 56,
             "reason": ""
-          }
-        ],
-        "subs": [
-          {
-            "r": "R3",
-            "name": "Chivas2026",
-            "power": 57,
-            "reason": "dự bị",
-            "vol_sub": true
           },
           {
             "r": "R3",
@@ -1185,6 +1164,27 @@
             "name": "Trai Cầu Tõm",
             "power": 55.5,
             "reason": ""
+          }
+        ],
+        "subs": [
+          {
+            "r": "R2",
+            "name": "KhoaiiTây",
+            "power": 58.2,
+            "reason": "AFK (Cuong)"
+          },
+          {
+            "r": "R3",
+            "name": "Sầu Miu Miu",
+            "power": 58,
+            "reason": "AFK (Cuong)"
+          },
+          {
+            "r": "R3",
+            "name": "Chivas2026",
+            "power": 57,
+            "reason": "dự bị",
+            "vol_sub": true
           },
           {
             "r": "R3",
