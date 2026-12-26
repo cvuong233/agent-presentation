@@ -654,7 +654,9 @@
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 57.32
+      "power": 57.32,
+      "banned": true,
+      "note": "Banned from registering (SM & HN) by Cuong 2026-12-26 - until further notice"
     },
     "War Soldier 01": {
       "rank": "R3",
