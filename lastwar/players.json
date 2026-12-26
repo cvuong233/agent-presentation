@@ -622,16 +622,19 @@
     },
     "Sầu Miu Miu": {
       "rank": "R3",
-      "note": "",
+      "note": "Subs only for next week (battles up to Sat 2027-01-02) - AFK punishment by Cuong 2026-12-26",
       "power": 58,
       "yc_sm": 0,
-      "yc_hn": 0
+      "yc_hn": 0,
+      "force_sub_until": "2027-01-02"
     },
     "KhoaiiTây": {
       "rank": "R2",
       "power": 58.2,
       "yc_sm": 0,
-      "yc_hn": 0
+      "yc_hn": 0,
+      "force_sub_until": "2027-01-02",
+      "note": "Subs only for next week (battles up to Sat 2027-01-02) - AFK punishment by Cuong 2026-12-26"
     },
     "Bảo Anh 2011": {
       "rank": "R2",
@@ -1114,6 +1117,18 @@
             "reason": ""
           },
           {
+            "r": "R2",
+            "name": "KhoaiiTây",
+            "power": 58.2,
+            "reason": ""
+          },
+          {
+            "r": "R3",
+            "name": "Sầu Miu Miu",
+            "power": 58,
+            "reason": ""
+          },
+          {
             "r": "R3",
             "name": "Phạm khánhh",
             "power": 58,
@@ -1154,6 +1169,15 @@
             "name": "Đập Chai",
             "power": 56,
             "reason": ""
+          }
+        ],
+        "subs": [
+          {
+            "r": "R3",
+            "name": "Chivas2026",
+            "power": 57,
+            "reason": "dự bị",
+            "vol_sub": true
           },
           {
             "r": "R3",
@@ -1166,27 +1190,6 @@
             "name": "Trai Cầu Tõm",
             "power": 55.5,
             "reason": ""
-          }
-        ],
-        "subs": [
-          {
-            "r": "R2",
-            "name": "KhoaiiTây",
-            "power": 58.2,
-            "reason": "AFK (Cuong)"
-          },
-          {
-            "r": "R3",
-            "name": "Sầu Miu Miu",
-            "power": 58,
-            "reason": "AFK (Cuong)"
-          },
-          {
-            "r": "R3",
-            "name": "Chivas2026",
-            "power": 57,
-            "reason": "dự bị",
-            "vol_sub": true
           },
           {
             "r": "R3",
