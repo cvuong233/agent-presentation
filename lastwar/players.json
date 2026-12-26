@@ -622,19 +622,19 @@
     },
     "Sầu Miu Miu": {
       "rank": "R3",
-      "note": "Subs only for next week (battles up to Sat 2027-01-02) - AFK punishment by Cuong 2026-12-26",
+      "note": "SM subs only for next week (SM battles up to Sat 2027-01-02) - AFK punishment by Cuong 2026-12-26",
       "power": 58,
       "yc_sm": 0,
       "yc_hn": 0,
-      "force_sub_until": "2027-01-02"
+      "force_sub_sm_until": "2027-01-02"
     },
     "KhoaiiTây": {
       "rank": "R2",
       "power": 58.2,
       "yc_sm": 0,
       "yc_hn": 0,
-      "force_sub_until": "2027-01-02",
-      "note": "Subs only for next week (battles up to Sat 2027-01-02) - AFK punishment by Cuong 2026-12-26"
+      "note": "SM subs only for next week (SM battles up to Sat 2027-01-02) - AFK punishment by Cuong 2026-12-26",
+      "force_sub_sm_until": "2027-01-02"
     },
     "Bảo Anh 2011": {
       "rank": "R2",
