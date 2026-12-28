@@ -1186,6 +1186,12 @@
           },
           {
             "r": "R3",
+            "name": "eMorgenröte",
+            "power": 60.7,
+            "reason": ""
+          },
+          {
+            "r": "R3",
             "name": "63 TiềnGiang",
             "power": 60,
             "reason": ""
@@ -1261,12 +1267,6 @@
             "name": "hanubeast",
             "power": 54.9,
             "reason": ""
-          },
-          {
-            "r": "R3",
-            "name": "cu tí nhỏ xíu",
-            "power": 53,
-            "reason": ""
           }
         ],
         "subs": [
@@ -1281,6 +1281,12 @@
             "name": "休閒兔OoO Thỏ",
             "power": 58.83,
             "reason": "yc=1"
+          },
+          {
+            "r": "R3",
+            "name": "cu tí nhỏ xíu",
+            "power": 53,
+            "reason": ""
           }
         ],
         "dayoff": [],
