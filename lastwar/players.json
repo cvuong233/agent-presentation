@@ -34,7 +34,7 @@
       "RùaNgáo",
       "CWAN 13",
       "Đập Chai",
-      "M A T E",
+      "GATTO",
       "K A Z U U M A",
       "No CommenT",
       "小小兔兔",
@@ -110,8 +110,7 @@
       "Sting Chanh",
       "Chỉ huy TcSnack",
       "Hồng hài dón",
-      "anh thợ sửa máy",
-      "GATTO"
+      "anh thợ sửa máy"
     ],
     "R2": [
       "KhoaiiTây",
@@ -687,11 +686,11 @@
       "yc_hn": 0,
       "power": 51.62
     },
-    "M A T E": {
+    "GATTO": {
       "rank": "R3",
       "yc_sm": 0,
       "yc_hn": 0,
-      "power": 58
+      "power": 59
     },
     "K A Z U U M A": {
       "rank": "R3",
@@ -864,12 +863,6 @@
       "power": 53,
       "banned": true,
       "note": "Banned from registering (SM & HN) by Cuong 2026-12-16 - until further notice"
-    },
-    "GATTO": {
-      "rank": "R3",
-      "yc_sm": 0,
-      "yc_hn": 0,
-      "power": 59
     }
   },
   "next_lineup": {
