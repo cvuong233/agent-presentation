@@ -1296,6 +1296,13 @@
           },
           {
             "r": "R3",
+            "name": "Chivas2026",
+            "power": 57,
+            "reason": "dự bị",
+            "vol_sub": true
+          },
+          {
+            "r": "R3",
             "name": "cu tí nhỏ xíu",
             "power": 53,
             "reason": ""
