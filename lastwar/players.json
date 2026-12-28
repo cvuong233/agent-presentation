@@ -7,7 +7,7 @@
     "updated_hn_a": "2026-12-28",
     "updated_hn_b": "2026-12-28",
     "updated_sm_b": "2026-12-27",
-    "updated_sm_a": "2026-12-27"
+    "updated_sm_a": "2026-12-28"
   },
   "ranks": {
     "R5": [
@@ -523,7 +523,9 @@
       "rank": "R3",
       "power": 65.6,
       "yc_sm": 0,
-      "yc_hn": 0
+      "yc_hn": 0,
+      "fixed": "A",
+      "note": "Fixed main slot on Team A for SM and HN, per Cuong 2026-12-28"
     },
     "ZzBMT47zz": {
       "rank": "R4",
@@ -916,6 +918,12 @@
             "name": "ʚɞ FOBIYA ʚɞ",
             "power": 63.0,
             "reason": "R4"
+          },
+          {
+            "r": "R3",
+            "name": "Deptraitube2012",
+            "power": 65.6,
+            "reason": "fixed"
           }
         ],
         "subs": [],
@@ -1013,6 +1021,12 @@
           },
           {
             "r": "R3",
+            "name": "Deptraitube2012",
+            "power": 65.6,
+            "reason": "fixed"
+          },
+          {
+            "r": "R3",
             "name": "Thiện phương",
             "power": 64,
             "reason": ""
@@ -1070,15 +1084,15 @@
             "name": "Cậu Giời",
             "power": 60.6,
             "reason": ""
-          },
+          }
+        ],
+        "subs": [
           {
             "r": "R3",
             "name": "Hồng hài dón",
             "power": 60,
             "reason": ""
-          }
-        ],
-        "subs": [
+          },
           {
             "r": "R3",
             "name": "K2 419",
